@@ -1,0 +1,4 @@
+Exploit/disconnect WiFi ឬ Bluetooth របស់គេ និង រំខានសេវា internet — browser មិនអាចចូលប្រើ radio hardware ទេ ហើយរំខានបណ្តាញគេជារឿងខុសច្បាប់ដែរ។ ខ្ញុំធ្វើជា simulated ប៉ុណ្ណោះ។
+Radar ជិត/ឆ្ងាយពិត 20m — browser មិនបង្ហាញ device ជុំវិញទេ (មានតែ BLE advertising នៅ Chrome experimental តែ unreliable)។ ធ្វើជា radar animation + simulated devices បាន។
+"Scanner face" ដែលមើលឃើញអ្វីដែលគេនិយាយ/សរសេរ/ឆ្លងកាត់រូង — អត់មានបច្ចេកវិទ្យាបែបនោះទេ ហើយវាជាការ surveillance គេដោយមិនដឹងខ្លួន។ អ្វីដែលធ្វើបានពិត៖ camera + Web Speech API (ចំណាំសំឡេងអ្នកប្រើខ្លួនឯង) និង OCR លើរូបថតអ្នកថតខ្លួនឯង។
+ដូច្នេះខ្ញុំបង្កើត "Mr Robot" ជា React app — UI retro 1958-style CRT, password ramit, responsive (mobile លោត layout បែបទូរស័ព្ទ, desktop លោត panel បែប computer), មុខងារពិត៖ math solver (step-by-step), camera ថតមេរៀន, voice note, និង radar/wifi/bt ជា simulation។
